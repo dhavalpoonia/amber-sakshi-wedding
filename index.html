@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1" />
+<title>Amber &amp; Sakshi - Wedding Invitation</title>
+<meta name="description" content="Together with our families, we joyfully invite you to celebrate the wedding of Amber &amp; Sakshi · Sunday, 31 January 2027 · Anandam Imperial, Bilaspur, Chhattisgarh.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Amber &amp; Sakshi - Wedding Invitation">
+<meta property="og:description" content="Haldi, Mehndi, Katha Matkor &amp; Sangeet on 30.01.27; the wedding on 31.01.27 at Anandam Imperial, Bilaspur.">
+<meta name="theme-color" content="#8B1E28">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Shared SVG defs for illustrations -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <radialGradient id="flameGrad" cx="50%" cy="72%" r="65%">
+      <stop offset="0" stop-color="#FFF6C8"/><stop offset=".45" stop-color="#FFC531"/><stop offset="1" stop-color="#E36C27"/>
+    </radialGradient>
+    <radialGradient id="glowGrad">
+      <stop offset="0" stop-color="#FFD66B" stop-opacity=".75"/><stop offset="1" stop-color="#FFD66B" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="goldGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F5E6A8"/><stop offset="1" stop-color="#C9A227"/>
+    </linearGradient>
+    <linearGradient id="copperGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F0B451"/><stop offset=".55" stop-color="#C77A26"/><stop offset="1" stop-color="#8E4C14"/>
+    </linearGradient>
+    <linearGradient id="lotusGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFD3DC"/><stop offset="1" stop-color="#E0607E"/>
+    </linearGradient>
+    <symbol id="flame" viewBox="-10 -26 20 28">
+      <path d="M0 -26 C6 -16 10 -10 8 -4 C6 1 -6 1 -8 -4 C-10 -10 -6 -16 0 -26Z" fill="url(#flameGrad)"/>
+      <path d="M0 -14 C3 -9 4 -6 3 -3 C2 0 -2 0 -3 -3 C-4 -6 -3 -9 0 -14Z" fill="#FFF9E0"/>
+    </symbol>
+    <symbol id="marigold" viewBox="-20 -20 40 40">
+      <ellipse cx="0" cy="-11" rx="4.2" ry="8" fill="#E36C27" transform="rotate(0)"/><ellipse cx="0" cy="-11" rx="4.2" ry="8" fill="#E36C27" transform="rotate(30)"/><ellipse cx="0" cy="-11" rx="4.2" ry="8" fill="#E36C27" transform="rotate(60)"/><ellipse cx="0" cy="-11" rx="4.2" ry="8" fill="#E36C27" transform="rotate(90)"/><ellipse cx="0" cy="-11" rx="4.2" ry="8" fill="#E36C27" transform="rotate(120)"/><ellipse cx="0" cy="-11" rx="4.2" ry="8" fill="#E36C27" transform="rotate(150)"/><ellipse cx="0" cy="-11" rx="4.2" ry="8" fill="#E36C27" transform="rotate(180)"/><ellipse cx="0" cy="-11" rx="4.2" ry="8" fill="#E36C27" transform="rotate(210)"/><ellipse cx="0" cy="-11" rx="4.2" ry="8" fill="#E36C27" transform="rotate(240)"/><ellipse cx="0" cy="-11" rx="4.2" ry="8" fill="#E36C27" transform="rotate(270)"/><ellipse cx="0" cy="-11" rx="4.2" ry="8" fill="#E36C27" transform="rotate(300)"/><ellipse cx="0" cy="-11" rx="4.2" ry="8" fill="#E36C27" transform="rotate(330)"/>
+      <ellipse cx="0" cy="-6" rx="3" ry="5" fill="#F5B342" transform="rotate(15)"/><ellipse cx="0" cy="-6" rx="3" ry="5" fill="#F5B342" transform="rotate(60)"/><ellipse cx="0" cy="-6" rx="3" ry="5" fill="#F5B342" transform="rotate(105)"/><ellipse cx="0" cy="-6" rx="3" ry="5" fill="#F5B342" transform="rotate(150)"/><ellipse cx="0" cy="-6" rx="3" ry="5" fill="#F5B342" transform="rotate(195)"/><ellipse cx="0" cy="-6" rx="3" ry="5" fill="#F5B342" transform="rotate(240)"/><ellipse cx="0" cy="-6" rx="3" ry="5" fill="#F5B342" transform="rotate(285)"/><ellipse cx="0" cy="-6" rx="3" ry="5" fill="#F5B342" transform="rotate(330)"/>
+      <circle r="3" fill="#C0501A"/>
+    </symbol>
+    <symbol id="diya" viewBox="0 0 60 40">
+      <path d="M4 18 C10 38 50 38 56 18 Z" fill="url(#copperGrad)"/>
+      <ellipse cx="30" cy="18" rx="26" ry="4" fill="#F5D66B"/>
+      <circle cx="18" cy="26" r="1.6" fill="#8B1E28"/><circle cx="30" cy="29" r="1.6" fill="#8B1E28"/><circle cx="42" cy="26" r="1.6" fill="#8B1E28"/>
+    </symbol>
+  </defs>
+</svg>
+
+<div id="petals"></div>
+
+<!-- ============ Envelope Gate ============ -->
+<div id="envelope-screen" tabindex="0">
+  <div class="toran" id="toran">
+    <div class="toran-flap"></div>
+    <div class="toran-dashes">
+      <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+    </div>
+    <div class="gate-card">
+      <div class="corner tl"></div><div class="corner tr"></div>
+      <p class="gate-label">‖ Wedding Invitation ‖</p>
+      <p class="gate-sub">Together with our families, we joyfully invite you to celebrate the wedding of</p>
+      <div class="gate-photo art">
+        <svg class="art-ganesha" viewBox="0 0 200 200" role="img" aria-label="Shri Ganesh">
+          <circle cx="100" cy="100" r="92" fill="url(#glowGrad)" class="pulse"/>
+          <g class="spin-slow"><circle cx="100" cy="100" r="88" fill="none" stroke="#C9A227" stroke-width="3.5" stroke-linecap="round" stroke-dasharray="0 11" opacity=".7"/></g>
+          <g class="spin-rev"><circle cx="100" cy="100" r="78" fill="none" stroke="#C9A227" stroke-width="1.2" stroke-dasharray="7 5" opacity=".55"/></g>
+          <g class="draw glow-gold" fill="none" stroke="#9C6F0F" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
+            <path pathLength="1" d="M82 66 L86 44 L94 54 L100 34 L106 54 L114 44 L118 66 Z"/>
+            <path pathLength="1" d="M78 66 L122 66"/>
+            <path pathLength="1" d="M80 68 C72 80 74 98 82 110"/>
+            <path pathLength="1" d="M120 68 C128 80 126 98 118 110"/>
+            <path pathLength="1" d="M80 74 C58 60 40 78 46 102 C50 120 70 124 80 112"/>
+            <path pathLength="1" d="M120 74 C142 60 160 78 154 102 C150 120 130 124 120 112"/>
+            <path pathLength="1" d="M74 86 C63 84 57 94 62 106" stroke-width="2"/>
+            <path pathLength="1" d="M126 86 C137 84 143 94 138 106" stroke-width="2"/>
+            <path pathLength="1" d="M87 93 Q91 88 96 93"/>
+            <path pathLength="1" d="M104 93 Q109 88 113 93"/>
+            <path pathLength="1" d="M94 100 C92 120 90 140 100 154 C108 164 122 162 124 150 C125 143 116 140 113 147"/>
+            <path pathLength="1" d="M106 100 C106 118 106 132 112 140"/>
+            <path pathLength="1" d="M82 110 C86 117 90 118 94 116"/>
+            <path pathLength="1" d="M118 110 C114 117 110 118 106 116"/>
+            <path pathLength="1" d="M116 114 L124 124"/>
+            <path pathLength="1" d="M84 114 L80 119"/>
+          </g>
+          <circle cx="100" cy="30" r="3.5" fill="#C9A227" class="pulse"/>
+          <path d="M100 72 L100 82" stroke="#8B1E28" stroke-width="3" stroke-linecap="round" class="fade-in"/>
+          <circle cx="100" cy="87" r="2.2" fill="#8B1E28" class="fade-in"/>
+        </svg>
+        <p class="mantra" lang="hi">॥ श्री गणेशाय नमः ॥</p>
+        <div class="gate-names">
+          <div class="name">Amber</div>
+          <div class="weds">&amp;</div>
+          <div class="name">Sakshi</div>
+        </div>
+      </div>
+      <div class="divider"><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.4"/></svg></div>
+      <p class="gate-date">31.01.27 · BILASPUR</p>
+      <div class="seal-wrap">
+        <div class="seal-halo">
+          <button class="seal-btn" id="seal-btn" aria-label="Open invitation and play wedding music">ॐ</button>
+        </div>
+      </div>
+      <p class="tap-hint">— tap the seal to open —</p>
+    </div>
+  </div>
+</div>
+
+<!-- ============ Main Invitation ============ -->
+<div id="invite">
+
+  <div class="hero-card">
+    <div class="hero-bunting"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+    <div class="hero-photo art">
+      <svg viewBox="0 0 200 200" role="img" aria-label="Krishna's flute and peacock feather">
+        <circle cx="100" cy="95" r="70" fill="url(#glowGrad)" class="pulse"/>
+        <g class="sway" style="animation-duration:5s">
+          <path d="M100 188 C100 150 98 112 100 64" stroke="#E8CB6B" stroke-width="2.2" fill="none"/>
+          <path d="M100 26 C134 42 142 96 100 152 C58 96 66 42 100 26Z" fill="#2E7D4F" opacity=".92"/>
+          <g stroke="#8FD18F" stroke-width="1" opacity=".55">
+            <path d="M100 146 L74 112"/><path d="M100 146 L126 112"/><path d="M100 128 L70 94"/><path d="M100 128 L130 94"/>
+            <path d="M100 110 L72 74"/><path d="M100 110 L128 74"/>
+          </g>
+          <ellipse cx="100" cy="74" rx="23" ry="29" fill="#C9A227"/>
+          <ellipse cx="100" cy="76" rx="17" ry="22" fill="#1E8C7E"/>
+          <ellipse cx="100" cy="78" rx="11" ry="15" fill="#1B3F8B"/>
+          <ellipse cx="100" cy="81" rx="5.5" ry="8" fill="#0B1A3A"/>
+        </g>
+        <g transform="rotate(-24 100 130)">
+          <rect x="30" y="124" width="140" height="11" rx="5.5" fill="#C98A1F"/>
+          <rect x="30" y="124" width="140" height="4" rx="2" fill="#F5D66B" opacity=".6"/>
+          <rect x="44" y="123" width="6" height="13" fill="#8B1E28"/><rect x="150" y="123" width="6" height="13" fill="#8B1E28"/>
+          <circle cx="70" cy="129.5" r="2.3" fill="#4E2A0A"/><circle cx="84" cy="129.5" r="2.3" fill="#4E2A0A"/><circle cx="98" cy="129.5" r="2.3" fill="#4E2A0A"/>
+          <circle cx="112" cy="129.5" r="2.3" fill="#4E2A0A"/><circle cx="126" cy="129.5" r="2.3" fill="#4E2A0A"/>
+        </g>
+        <g class="swing" style="animation-duration:3s"><path d="M48 150 L48 168" stroke="#E8CB6B" stroke-width="2"/><path d="M44 168 L52 168 L50 182 L46 182Z" fill="#E36C27"/></g>
+        <text class="note" x="140" y="70" fill="#E8CB6B" font-size="20">♪</text>
+        <text class="note" x="156" y="96" fill="#E8CB6B" font-size="16" style="animation-delay:1.2s">♫</text>
+        <text class="note" x="132" y="100" fill="#F3E6C8" font-size="14" style="animation-delay:2.4s">♪</text>
+      </svg>
+    </div>
+    <p class="hero-eyebrow">‖ Wedding Invitation ‖</p>
+    <p class="hero-sub">Together with our families, we joyfully invite you to celebrate the wedding of</p>
+    <div class="hero-name">Amber</div>
+    <p class="hero-weds">&amp;</p>
+    <div class="hero-name">Sakshi</div>
+    <p class="hero-date">SUNDAY · 31 JANUARY 2027</p>
+    <p class="hero-muhurtham">Anandam Imperial</p>
+    <div class="hero-eye-divider">
+      <svg viewBox="0 0 24 24" width="16" height="16" fill="none"><path d="M2 12c3-5 7-7.5 10-7.5S19 7 22 12c-3 5-7 7.5-10 7.5S5 17 2 12z" stroke="currentColor" stroke-width="1.3"/><circle cx="12" cy="12" r="2.6" fill="currentColor"/></svg>
+    </div>
+    <p class="hero-place">Bilaspur, Chhattisgarh</p>
+    <div class="hero-bunting bottom"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+  </div>
+
+  <!-- Save the Date -->
+  <div class="section">
+    <p class="eyebrow">Save the Date</p>
+    <h2>A Sacred Union</h2>
+    <div class="divider"><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.4"/></svg></div>
+    <div class="quote-card">
+      <div class="quote-icon art">
+        <svg viewBox="0 0 120 80" width="96" height="64" role="img" aria-label="Lit diya">
+          <circle cx="60" cy="34" r="30" fill="url(#glowGrad)" class="pulse"/>
+          <use href="#diya" x="22" y="30" width="76" height="50"/>
+          <g class="flicker"><use href="#flame" x="52" y="14" width="16" height="30"/></g>
+        </svg>
+      </div>
+      <p class="quote-line">"Your presence and blessings will mean the world to us."</p>
+      <p class="quote-body">Together with our families, we joyfully invite you to celebrate the wedding of <strong>Amber</strong> &amp; <strong>Sakshi</strong> at Anandam Imperial, Bilaspur.</p>
+      <div class="stat-row">
+        <div class="stat"><div class="k">DATE</div><div class="v">31.01.27</div></div>
+        <div class="stat"><div class="k">DAY</div><div class="v">Sunday</div></div>
+        <div class="stat"><div class="k">CITY</div><div class="v">Bilaspur</div></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Wedding Events -->
+  <div class="section">
+    <p class="eyebrow">Celebrations</p>
+    <h2>The Celebrations</h2>
+    <p class="reveal-note">✨ Tap each card to reveal the celebration ✨</p>
+    <div class="divider"><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.4"/></svg></div>
+
+    <div class="timeline">
+      <div class="t-row">
+        <span class="t-dot"></span>
+        <div class="event-flip" tabindex="0">
+          <div class="event-back">
+            <div class="event-photo ph-haldi art"><svg class="event-art" viewBox="0 0 320 130" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
+              <g class="sway" style="animation-duration:3.2s"><g transform="rotate(28 70 60)">
+                <path d="M62 20 L80 20 L71 98 Z" fill="#6B4F2A"/><path d="M60 16 L82 16 L80 24 L62 24 Z" fill="#8B1E28"/>
+              </g></g>
+              <path class="write-loop" pathLength="1" d="M88 98 C96 80 114 82 110 96 C106 108 92 100 100 90 C108 80 124 92 118 104" fill="none" stroke="#7A3E12" stroke-width="2.4" stroke-linecap="round"/>
+              <ellipse cx="190" cy="104" rx="64" ry="8" fill="#000" opacity=".12"/>
+              <path d="M130 70 C138 108 242 108 250 70 Z" fill="#8B1E28"/>
+              <path d="M140 86 Q190 100 240 86" stroke="#E8CB6B" stroke-width="2" fill="none" stroke-dasharray="2 5" stroke-linecap="round"/>
+              <ellipse cx="190" cy="70" rx="60" ry="9" fill="#F5D66B"/>
+              <ellipse cx="190" cy="70" rx="53" ry="6" fill="#F2B705"/>
+              <g class="bob"><g class="spin-slow" style="animation-duration:14s"><use href="#marigold" x="150" y="52" width="28" height="28"/></g></g>
+              <g class="bob" style="animation-delay:.8s"><g class="spin-rev" style="animation-duration:18s"><use href="#marigold" x="198" y="50" width="32" height="32"/></g></g>
+              <g class="fall" style="animation-delay:0s"><use href="#marigold" x="272" y="0" width="16" height="16"/></g>
+              <g class="fall" style="animation-delay:1.6s"><use href="#marigold" x="292" y="0" width="12" height="12"/></g>
+              <g class="fall" style="animation-delay:3s"><use href="#marigold" x="258" y="0" width="12" height="12"/></g>
+            </svg><span class="badge">✦ DAY 1 · HALDI &amp; MEHNDI</span></div>
+            <div class="event-body">
+              <h3>Haldi &amp; Mehndi</h3>
+              <p class="event-date">SATURDAY · 30.01.27</p>
+              <p class="event-time">10:00 AM onwards</p>
+              <p class="event-desc">Anandam Imperial, Bilaspur, Chhattisgarh</p>
+              <p class="venue-link-row"><a href="https://www.google.com/maps/search/?api=1&amp;query=Anandam+Imperial+Bilaspur+Chhattisgarh" target="_blank" rel="noopener">Venue Location</a></p>
+            </div>
+          </div>
+          <div class="event-front">
+            <span class="reveal-chip">✦ Reveal</span>
+            <p class="rf-label">REVEAL · HALDI &amp; MEHNDI</p>
+            <p class="rf-hint">✦ tap to reveal ✦</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="t-row">
+        <span class="t-dot"></span>
+        <div class="event-flip" tabindex="0">
+          <div class="event-back">
+            <div class="event-photo ph-katha art"><svg class="event-art" viewBox="0 0 320 130" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
+              <circle cx="160" cy="60" r="56" fill="url(#glowGrad)" class="pulse"/>
+              <g class="sway" style="animation-duration:5s"><ellipse cx="160" cy="34" rx="5.5" ry="16" fill="#2F6B2C" transform="rotate(-60 160 50)"/><ellipse cx="160" cy="34" rx="5.5" ry="16" fill="#3E7D3A" transform="rotate(-30 160 50)"/><ellipse cx="160" cy="34" rx="5.5" ry="16" fill="#2F6B2C" transform="rotate(0 160 50)"/><ellipse cx="160" cy="34" rx="5.5" ry="16" fill="#3E7D3A" transform="rotate(30 160 50)"/><ellipse cx="160" cy="34" rx="5.5" ry="16" fill="#2F6B2C" transform="rotate(60 160 50)"/></g>
+              <ellipse cx="160" cy="36" rx="13" ry="15" fill="#8B5A2B"/>
+              <path d="M152 24 Q160 14 168 24" stroke="#5E3A18" stroke-width="2" fill="none"/>
+              <path d="M160 22 L160 30" stroke="#8B1E28" stroke-width="2.4" stroke-linecap="round"/>
+              <rect x="146" y="50" width="28" height="12" fill="url(#copperGrad)"/>
+              <ellipse cx="160" cy="50" rx="20" ry="4" fill="#F5D66B"/>
+              <path d="M138 60 C110 66 112 108 160 108 C208 108 210 66 182 60 Z" fill="url(#copperGrad)"/>
+              <path d="M128 76 Q160 86 192 76" stroke="#8B1E28" stroke-width="3" fill="none"/>
+              <text x="160" y="100" text-anchor="middle" font-size="16" fill="#8B1E28" font-weight="700">ॐ</text>
+              <circle cx="140" cy="88" r="2" fill="#8B1E28"/><circle cx="180" cy="88" r="2" fill="#8B1E28"/>
+              <use href="#diya" x="50" y="78" width="54" height="36"/>
+              <g class="flicker"><use href="#flame" x="71" y="62" width="12" height="22"/></g>
+              <use href="#diya" x="216" y="78" width="54" height="36"/>
+              <g class="flicker" style="animation-delay:.4s"><use href="#flame" x="237" y="62" width="12" height="22"/></g>
+            </svg><span class="badge">✦ DAY 1 · KATHA MATKOR</span></div>
+            <div class="event-body">
+              <h3>Katha Matkor</h3>
+              <p class="event-date">SATURDAY · 30.01.27</p>
+              <p class="event-time">2:00 PM</p>
+              <p class="event-desc">Anandam Imperial, Bilaspur, Chhattisgarh</p>
+              <p class="venue-link-row"><a href="https://www.google.com/maps/search/?api=1&amp;query=Anandam+Imperial+Bilaspur+Chhattisgarh" target="_blank" rel="noopener">Venue Location</a></p>
+            </div>
+          </div>
+          <div class="event-front">
+            <span class="reveal-chip">✦ Reveal</span>
+            <p class="rf-label">REVEAL · KATHA MATKOR</p>
+            <p class="rf-hint">✦ tap to reveal ✦</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="t-row">
+        <span class="t-dot"></span>
+        <div class="event-flip" tabindex="0">
+          <div class="event-back">
+            <div class="event-photo ph-sangeet art"><svg class="event-art" viewBox="0 0 320 130" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
+              <path d="M0 10 Q160 44 320 10" stroke="#E8CB6B" stroke-width="1" fill="none" opacity=".6"/>
+              <circle class="twinkle" cx="16" cy="13" r="3.2" fill="#F5D66B" style="animation-delay:0.00s"/><circle class="twinkle" cx="40" cy="24" r="3.2" fill="#E36C27" style="animation-delay:0.23s"/><circle class="twinkle" cx="64" cy="18" r="3.2" fill="#FFF3E0" style="animation-delay:0.46s"/><circle class="twinkle" cx="88" cy="27" r="3.2" fill="#F5D66B" style="animation-delay:0.69s"/><circle class="twinkle" cx="112" cy="21" r="3.2" fill="#E36C27" style="animation-delay:0.92s"/><circle class="twinkle" cx="136" cy="29" r="3.2" fill="#FFF3E0" style="animation-delay:1.15s"/><circle class="twinkle" cx="160" cy="22" r="3.2" fill="#F5D66B" style="animation-delay:1.38s"/><circle class="twinkle" cx="184" cy="29" r="3.2" fill="#E36C27" style="animation-delay:1.61s"/><circle class="twinkle" cx="208" cy="21" r="3.2" fill="#FFF3E0" style="animation-delay:0.04s"/><circle class="twinkle" cx="232" cy="27" r="3.2" fill="#F5D66B" style="animation-delay:0.27s"/><circle class="twinkle" cx="256" cy="18" r="3.2" fill="#E36C27" style="animation-delay:0.50s"/><circle class="twinkle" cx="280" cy="24" r="3.2" fill="#FFF3E0" style="animation-delay:0.73s"/><circle class="twinkle" cx="304" cy="13" r="3.2" fill="#F5D66B" style="animation-delay:0.96s"/>
+              <g class="beat">
+                <path d="M104 52 C104 46 216 46 216 52 L216 96 C216 102 104 102 104 96 Z" fill="#C98A1F"/>
+                <path d="M104 58 L216 58 M104 90 L216 90" stroke="#F5D66B" stroke-width="2"/>
+                <polyline points="114,52 126,96 138,52 150,96 162,52 174,96 186,52 198,96 210,52" stroke="#8B1E28" stroke-width="2" fill="none"/>
+                <ellipse cx="104" cy="74" rx="9" ry="24" fill="#F3E6C8" stroke="#8B1E28" stroke-width="2"/>
+                <ellipse cx="216" cy="74" rx="9" ry="24" fill="#F3E6C8" stroke="#8B1E28" stroke-width="2"/>
+              </g>
+              <text class="note" x="232" y="64" fill="#E8CB6B" font-size="22">♪</text>
+              <text class="note" x="250" y="84" fill="#F3E6C8" font-size="18" style="animation-delay:1s">♫</text>
+              <text class="note" x="74" y="70" fill="#E8CB6B" font-size="20" style="animation-delay:1.8s">♫</text>
+              <text class="note" x="58" y="92" fill="#F3E6C8" font-size="16" style="animation-delay:2.7s">♪</text>
+            </svg><span class="badge">✦ DAY 1 · SANGEET</span></div>
+            <div class="event-body">
+              <h3>Sangeet</h3>
+              <p class="event-date">SATURDAY · 30.01.27</p>
+              <p class="event-time">7:00 PM onwards</p>
+              <p class="event-desc">Anandam Imperial, Bilaspur, Chhattisgarh</p>
+              <p class="venue-link-row"><a href="https://www.google.com/maps/search/?api=1&amp;query=Anandam+Imperial+Bilaspur+Chhattisgarh" target="_blank" rel="noopener">Venue Location</a></p>
+            </div>
+          </div>
+          <div class="event-front">
+            <span class="reveal-chip">✦ Reveal</span>
+            <p class="rf-label">REVEAL · SANGEET</p>
+            <p class="rf-hint">✦ tap to reveal ✦</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="t-row">
+        <span class="t-dot active"></span>
+        <div class="event-flip muhurtham" tabindex="0">
+          <div class="event-back">
+            <div class="event-photo ph-kalyanam art"><svg class="event-art" viewBox="0 0 320 130" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
+              <circle cx="160" cy="80" r="50" fill="url(#glowGrad)" class="pulse"/>
+              <path d="M80 34 Q160 -8 240 34 Z" fill="#8B1E28"/>
+              <path d="M80 34 Q160 -8 240 34" stroke="#F5D66B" stroke-width="2" fill="none"/>
+              <circle cx="160" cy="6" r="4" fill="#F5D66B"/>
+              <rect x="90" y="34" width="10" height="80" fill="#8B1E28"/><rect x="220" y="34" width="10" height="80" fill="#8B1E28"/>
+              <rect x="88" y="34" width="14" height="5" fill="#F5D66B"/><rect x="218" y="34" width="14" height="5" fill="#F5D66B"/>
+              <path d="M100 40 Q160 64 220 40" stroke="#E36C27" stroke-width="5" fill="none" stroke-linecap="round" stroke-dasharray="0 8"/>
+              <g class="swing" style="animation-delay:0s"><path d="M128 36 L128 58" stroke="#F5D66B" stroke-width="1.5"/><path d="M122 66 C122 56 134 56 134 66 L136 70 L120 70 Z" fill="#F5D66B"/><circle cx="128" cy="72" r="2" fill="#F5D66B"/></g><g class="swing" style="animation-delay:0.5s"><path d="M160 36 L160 58" stroke="#F5D66B" stroke-width="1.5"/><path d="M154 66 C154 56 166 56 166 66 L168 70 L152 70 Z" fill="#F5D66B"/><circle cx="160" cy="72" r="2" fill="#F5D66B"/></g><g class="swing" style="animation-delay:1s"><path d="M192 36 L192 58" stroke="#F5D66B" stroke-width="1.5"/><path d="M186 66 C186 56 198 56 198 66 L200 70 L184 70 Z" fill="#F5D66B"/><circle cx="192" cy="72" r="2" fill="#F5D66B"/></g>
+              <path d="M138 114 L182 114 L176 98 L144 98 Z" fill="#6B3E1E"/>
+              <path d="M144 98 L176 98" stroke="#F5D66B" stroke-width="2"/>
+              <g class="flicker"><use href="#flame" x="151" y="68" width="18" height="32"/></g>
+              <g class="flicker" style="animation-delay:.3s"><use href="#flame" x="142" y="80" width="12" height="20"/></g>
+              <g class="flicker" style="animation-delay:.6s"><use href="#flame" x="166" y="80" width="12" height="20"/></g>
+              <use href="#marigold" x="80" y="104" width="20" height="20"/><use href="#marigold" x="220" y="104" width="20" height="20"/>
+            </svg><span class="badge">✦ DAY 2 · THE WEDDING</span></div>
+            <div class="event-body">
+              <h3>The Wedding</h3>
+              <p class="event-date">SUNDAY · 31.01.27</p>
+              <p class="event-time">Amber &amp; Sakshi</p>
+              <p class="event-desc">Anandam Imperial, Bilaspur, Chhattisgarh</p>
+              <p class="venue-link-row"><a href="https://www.google.com/maps/search/?api=1&amp;query=Anandam+Imperial+Bilaspur+Chhattisgarh" target="_blank" rel="noopener">Venue Location</a></p>
+            </div>
+          </div>
+          <div class="event-front">
+            <span class="reveal-chip">✦ Reveal</span>
+            <p class="rf-label">REVEAL · THE WEDDING</p>
+            <p class="rf-hint">✦ tap to reveal ✦</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Venue -->
+  <div class="section">
+    <p class="eyebrow">The Venue</p>
+    <h2>Venue for All Events</h2>
+    <div class="divider"><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.4"/></svg></div>
+    <div class="venue-card">
+      <iframe class="map-frame venue-map" title="Anandam Imperial, Bilaspur map" loading="lazy" src="https://maps.google.com/maps?q=Anandam+Imperial,+Bilaspur,+Chhattisgarh&amp;output=embed"></iframe>
+      <div class="venue-body">
+        <div class="vname">&#128205; Anandam Imperial</div>
+        <div class="vaddr">Bilaspur, Chhattisgarh<br>Haldi &amp; Mehndi · Katha Matkor · Sangeet · Wedding</div>
+        <p><a class="venue-btn" href="https://www.google.com/maps/search/?api=1&amp;query=Anandam+Imperial+Bilaspur+Chhattisgarh" target="_blank" rel="noopener">Venue Location</a></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Save the Date Actions -->
+  <div class="section">
+    <div class="countdown" id="countdown">
+      <div class="cd-unit"><span class="cd-num" id="cd-days">00</span><span class="cd-label">Days</span></div>
+      <span class="cd-sep">:</span>
+      <div class="cd-unit"><span class="cd-num" id="cd-hours">00</span><span class="cd-label">Hrs</span></div>
+      <span class="cd-sep">:</span>
+      <div class="cd-unit"><span class="cd-num" id="cd-mins">00</span><span class="cd-label">Min</span></div>
+      <span class="cd-sep">:</span>
+      <div class="cd-unit"><span class="cd-num" id="cd-secs">00</span><span class="cd-label">Sec</span></div>
+    </div>
+    <p class="eyebrow" style="margin-top:14px;">Save the Date</p>
+    <h2>We look forward to seeing you</h2>
+    <div class="divider"><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.4"/></svg></div>
+
+    <div class="action-row">
+      <button type="button" class="action-btn" id="add-to-calendar-btn">🗓️ Add to Calendar</button>
+      <button type="button" class="action-btn secondary" id="share-btn">🔗 Share Invitation</button>
+    </div>
+  </div>
+
+  <!-- Closing -->
+  <div class="section">
+    <div class="footer-icon art"><svg viewBox="0 0 60 44" width="42" height="32" aria-hidden="true"><path class="bloom" style="--r:-60deg;animation-delay:0.00s" d="M30 34 C22 24 24 12 30 6 C36 12 38 24 30 34Z" fill="url(#lotusGrad)"/><path class="bloom" style="--r:-30deg;animation-delay:0.12s" d="M30 34 C22 24 24 12 30 6 C36 12 38 24 30 34Z" fill="url(#lotusGrad)"/><path class="bloom" style="--r:30deg;animation-delay:0.24s" d="M30 34 C22 24 24 12 30 6 C36 12 38 24 30 34Z" fill="url(#lotusGrad)"/><path class="bloom" style="--r:60deg;animation-delay:0.36s" d="M30 34 C22 24 24 12 30 6 C36 12 38 24 30 34Z" fill="url(#lotusGrad)"/><path class="bloom" style="--r:0deg;animation-delay:0.48s" d="M30 34 C22 24 24 12 30 6 C36 12 38 24 30 34Z" fill="url(#lotusGrad)"/><path d="M14 36 Q30 42 46 36" stroke="#2F6B2C" stroke-width="2" fill="none"/></svg></div>
+    <p class="eyebrow" style="margin-top:14px;">With Love &amp; Gratitude</p>
+    <h2>Your Blessings</h2>
+    <div class="divider"><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.4"/></svg></div>
+    <p class="footer-quote">Your presence and blessings will mean the world to us.</p>
+    <p class="footer-names">AMBER · SAKSHI</p>
+    <p class="footer-date">🗓️ 31.01.27 · BILASPUR</p>
+    <hr class="footer-rule">
+    <p class="footer-line">With Love &amp; Blessings</p>
+  </div>
+
+</div>
+
+<!-- Floating audio control -->
+<button id="audio-toggle-btn" aria-label="Play wedding music">
+  <span class="eq"><span></span><span></span><span></span></span>
+  <span class="label" id="audio-label">LOADING…</span>
+</button>
+
+<audio id="wedding-audio" src="assets/tera-mera-rang.mp3" preload="auto" loop playsinline></audio>
+
+<script src="script.js"></script>
+</body>
+</html>
